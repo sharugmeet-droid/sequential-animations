@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.animation-box {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+  background-color: #0288d1;
+  color: white;
+  line-height: 100px;
+  border-radius: 10px;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.animation-box.active {
+  opacity: 1;
+  transform: translateY(0);
+}
